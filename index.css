@@ -1,0 +1,195 @@
+.nav{
+    background-color: whitesmoke;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+.left{
+    color: brown;
+    font-size: 30px;
+    width: 30%;
+}
+
+
+a{
+    color: brown;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 10px;
+    width: 70%;
+    justify-content: end;
+}
+
+
+button{
+    background-color: brown;
+    font-size: 20px;
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(217, 142, 154);
+    color: black;
+}
+
+.pic{
+    width: 100%;
+    height: 500px;
+    background-image: url(https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1600);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.h1{
+    display: flex;
+    color: white;
+    font-size: 50px;
+    justify-content: center;
+    font-family:'Playfair Display', serif;
+
+}
+
+.h2{
+    margin-top: 20px;
+    display: flex;
+    color: white;
+    font-size: 24px;
+    font-family: 'Playfair Display', serif;
+}
+
+
+/* Container and Typography */
+.head{
+    padding: 10px;
+    background-color: whitesmoke;
+    width: 100%;
+    height: auto;
+}
+
+.title{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    color: brown;
+    text-align: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.box{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+    
+}
+
+.box1{
+    background-color: white;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 1px gray;
+    overflow: hidden;
+     transition: transform 0.3s ease;
+
+}
+
+.box1:hover{
+    transform: translateY(-5px);
+
+}
+
+.picture{
+    position: relative;
+    height: 200px;
+}
+
+img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: pink;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 12px;
+}
+
+.content {
+        text-align: center;
+        padding: 20px;
+}
+
+.content h3{
+        margin: 0 0 10px;
+        color: #333;
+}
+
+.content p{
+    color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-weight: bold;
+  color: #8d6e63;
+  font-size: 1.2rem !important;
+}
+
+.About{
+    margin: 10px;
+    padding: 10px;
+    border: rgb(191, 183, 183) 2px;
+  background-color: white;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+
+}
+
+.title1{
+    color: brown;
+    font-size: 50px;
+}
+p{
+    font-size: 20px;
+    text-align: center;
+}
+
+.About1{
+    margin-top: 100px;
+    padding: 10px;
+    border: rgb(191, 183, 183) 2px;
+  background-color: whitesmoke;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.end{
+    background-color: brown;
+    padding: 20px;
+    color: white;
+}
